@@ -83,10 +83,6 @@
   <img src="./profile/top-langs.svg" alt="Top languages" width="49%"/>
 </div>
 
-<div align="center">
-  <img src="./profile/pin-dark0ghost-andriller.svg" alt="Pinned repository" width="49%"/>
-</div>
-
 <!-- ═══════════════════ SNAKE ═══════════════════ -->
 ## 🐍 Contribution graph
 
